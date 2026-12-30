@@ -13,6 +13,7 @@ Projects, tools, community systems, AI experiments, and practical rites for the 
 
 <div class="btn-row">
 <a class="btn" href="/projects/lespri/">View Lespri Bot</a>
+<a class="btn alt" href="/projects/">All Projects</a>
 <a class="btn alt" href="/projects/lespri/privacy/">Privacy Policy</a>
 <a class="btn alt" href="/projects/lespri/terms/">Terms of Service</a>
 </div>
